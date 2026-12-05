@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="config"
+        android:enabled="true"
+        android:shortcutShortLabel="Configurar"
+        android:icon="@android:drawable/ic_menu_preferences">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.ejemplo.pixelhybridui"
+            android:targetClass="com.ejemplo.pixelhybridui.MainActivity">
+            <extra android:name="config" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>
